@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulário de Intenção - SENAI</title>
+</head>
+<body>
+
+    <header>
+        <a href="index.html">← Voltar para a Home</a>
+    </header>
+
+    <main>
+        <h1>Formulário de Intenção de Matrícula</h1>
+        <p>Preencha os dados abaixo para que possamos entrar em contato.</p>
+
+        <form action="#" method="post">
+            <section>
+                <div>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="curso">Curso:</label>
+                    <select id="curso" name="curso">
+                        <option value="mecanica">Mecânica</option>
+                        <option value="ti">TI (Informática)</option>
+                        <option value="eletrica">Elétrica</option>
+                    </select>
+                </div>
+
+                <br>
+
+                <div>
+                    <p>Turno:</p>
+                    <input type="radio" id="manha" name="turno" value="manha">
+                    <label for="manha">Manhã</label>
+
+                    <input type="radio" id="tarde" name="turno" value="tarde">
+                    <label for="tarde">Tarde</label>
+
+                    <input type="radio" id="noite" name="turno" value="noite">
+                    <label for="noite">Noite</label>
+                </div>
+            </section>
+
+            <br>
+
+            <button type="submit">Enviar Intenção</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SENAI Ribeirão Preto </p>
+    </footer>
+
+</body>
+</html>
